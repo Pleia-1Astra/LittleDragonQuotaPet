@@ -1,0 +1,202 @@
+{
+  "sourceURL": "https://github.com/lXiaoSel1/AI-Buddy/releases/download/v1.9.2/AI-Buddy-1.9.2-motion-chatgpt-60fps.zip",
+  "sourceSHA256": "db52ee89f764766710b2abbd74b8864bf1f3a30a4a311e0b3ef294c1ceda66a7",
+  "width": 240,
+  "height": 300,
+  "fps": 60,
+  "clips": [
+    {
+      "id": "land-recover",
+      "frames": 310,
+      "fps": 60,
+      "file": "land-recover.qpa",
+      "source": "assets/interaction-samples/chatgpt/land-recover-approved-e1-20261020/motion.webm",
+      "sha256": "932d0c10dd0a8379f54e771f1fd7bdb041d6f0bca77e352bd65a218258329961"
+    },
+    {
+      "id": "sleep-enter",
+      "frames": 310,
+      "fps": 60,
+      "file": "sleep-enter.qpa",
+      "source": "assets/interaction-samples/chatgpt/sleep-enter-approved-e1-20261020/motion.webm",
+      "sha256": "3023e732b2731825ac69898416185ea57a5dc51f66c37556fc4ba464b279579c"
+    },
+    {
+      "id": "sleep-loop",
+      "frames": 310,
+      "fps": 60,
+      "file": "sleep-loop.qpa",
+      "source": "assets/interaction-samples/chatgpt/sleep-loop-approved-e1-20261020/motion.webm",
+      "sha256": "60d2145beec042e688826ccaa10352e12cc957bd5303119e97ff0106e794e72d"
+    },
+    {
+      "id": "throw-loop",
+      "frames": 310,
+      "fps": 60,
+      "file": "throw-loop.qpa",
+      "source": "assets/interaction-samples/chatgpt/throw-loop-approved-e1-20261020/motion.webm",
+      "sha256": "90cc4627fac7024f8bfa2b62117460ddf681c23882a0946872512be0ef552049"
+    },
+    {
+      "id": "throw-start",
+      "frames": 310,
+      "fps": 60,
+      "file": "throw-start.qpa",
+      "source": "assets/interaction-samples/chatgpt/throw-start-approved-e1-20261020/motion.webm",
+      "sha256": "05d47cab18febc2dbaeaefa7fd94765552e92a5cf049e644769f9f52db29e4b0"
+    },
+    {
+      "id": "wake",
+      "frames": 310,
+      "fps": 60,
+      "file": "wake.qpa",
+      "source": "assets/interaction-samples/chatgpt/wake-approved-e1-20261020/motion.webm",
+      "sha256": "7259f16c25c05b5e1ce62dde2155188bd89551ed90ec18167a215d3b5bdd49b5"
+    },
+    {
+      "id": "emotion-angry",
+      "frames": 310,
+      "fps": 60,
+      "file": "emotion-angry.qpa",
+      "source": "assets/pet-characters/chatgpt/emotion-angry/motion.webm",
+      "sha256": "7d3542cbb08a014dd60ac8c6011c9ad6b684df9fb3b7c5ef4d30b778aaaf9855"
+    },
+    {
+      "id": "emotion-cheerful",
+      "frames": 310,
+      "fps": 60,
+      "file": "emotion-cheerful.qpa",
+      "source": "assets/pet-characters/chatgpt/emotion-cheerful/motion.webm",
+      "sha256": "4767811d4671f6dda5d020ccca6c81c0ab295f882246bfdf6ab2fdf11a1c3145"
+    },
+    {
+      "id": "emotion-confused",
+      "frames": 310,
+      "fps": 60,
+      "file": "emotion-confused.qpa",
+      "source": "assets/pet-characters/chatgpt/emotion-confused/motion.webm",
+      "sha256": "d939c606956cce70b50268c5fa7369deceb944daea720e8a8d00866f60f5c482"
+    },
+    {
+      "id": "emotion-exasperated",
+      "frames": 310,
+      "fps": 60,
+      "file": "emotion-exasperated.qpa",
+      "source": "assets/pet-characters/chatgpt/emotion-exasperated/motion.webm",
+      "sha256": "4b073dd846542938f3f49f55f58cc573959592a74dc1c76385be968da7ff0329"
+    },
+    {
+      "id": "emotion-frightened",
+      "frames": 310,
+      "fps": 60,
+      "file": "emotion-frightened.qpa",
+      "source": "assets/pet-characters/chatgpt/emotion-frightened/motion.webm",
+      "sha256": "6f0d35eb945209d4fba049dba3fcebf632ed7a20fb377cef6c8d6a57df813bab"
+    },
+    {
+      "id": "emotion-serious",
+      "frames": 310,
+      "fps": 60,
+      "file": "emotion-serious.qpa",
+      "source": "assets/pet-characters/chatgpt/emotion-serious/motion.webm",
+      "sha256": "85215932dc76ed954d679a7e64ce52741702f8d1da696a4ea1fbd829eecab026"
+    },
+    {
+      "id": "emotion-shy",
+      "frames": 310,
+      "fps": 60,
+      "file": "emotion-shy.qpa",
+      "source": "assets/pet-characters/chatgpt/emotion-shy/motion.webm",
+      "sha256": "99617edc5b3a4243182960b26a60b4793c2382be52dc761802965d9970c24305"
+    },
+    {
+      "id": "emotion-starry",
+      "frames": 310,
+      "fps": 60,
+      "file": "emotion-starry.qpa",
+      "source": "assets/pet-characters/chatgpt/emotion-starry/motion.webm",
+      "sha256": "e7487d08d879adb401546686b00bc7062c66a5f0e9638cb06266fb6acad4ddb5"
+    },
+    {
+      "id": "fail",
+      "frames": 310,
+      "fps": 60,
+      "file": "fail.qpa",
+      "source": "assets/pet-characters/chatgpt/fail/motion.webm",
+      "sha256": "c41fd477b823337aef7fd713898f64732120b6d452224b839164973b60af59ae"
+    },
+    {
+      "id": "idle",
+      "frames": 310,
+      "fps": 60,
+      "file": "idle.qpa",
+      "source": "assets/pet-characters/chatgpt/idle/motion.webm",
+      "sha256": "391378cbcd969aa4c34658ce955f530d41933d47791427db89e43bbfadd81ea7"
+    },
+    {
+      "id": "jump",
+      "frames": 310,
+      "fps": 60,
+      "file": "jump.qpa",
+      "source": "assets/pet-characters/chatgpt/jump/motion.webm",
+      "sha256": "995bc8ebddda9fc9848b73b49c0fc07e593061b349189a70352c88770a3a8fad"
+    },
+    {
+      "id": "look",
+      "frames": 310,
+      "fps": 60,
+      "file": "look.qpa",
+      "source": "assets/pet-characters/chatgpt/look/motion.webm",
+      "sha256": "8f68bccffdb905c0a8481e650f0fd16720be49d44d6fb83e63571d30566904ef"
+    },
+    {
+      "id": "move-left",
+      "frames": 310,
+      "fps": 60,
+      "file": "move-left.qpa",
+      "source": "assets/pet-characters/chatgpt/move-left/motion.webm",
+      "sha256": "dea3c018927a128d04d9fced9a4105a13d93ced9190dc5d375c6e7ad18d0b9e6"
+    },
+    {
+      "id": "move-right",
+      "frames": 310,
+      "fps": 60,
+      "file": "move-right.qpa",
+      "source": "assets/pet-characters/chatgpt/move-right/motion.webm",
+      "sha256": "b3c20a3fc584704a15c372808a4460da5d34a023d27a647dec31164be1f96022"
+    },
+    {
+      "id": "reviewing",
+      "frames": 310,
+      "fps": 60,
+      "file": "reviewing.qpa",
+      "source": "assets/pet-characters/chatgpt/reviewing/motion.webm",
+      "sha256": "ce5ebeaaa46db34698ae5d0aeb30a93cac3616ecf2cd60f542fac37e9a393080"
+    },
+    {
+      "id": "waiting",
+      "frames": 310,
+      "fps": 60,
+      "file": "waiting.qpa",
+      "source": "assets/pet-characters/chatgpt/waiting/motion.webm",
+      "sha256": "98bb00356a9eec98a83f57a4310bd3eb8c054f99e44b43a4de9de41ccf2bdbfe"
+    },
+    {
+      "id": "wave",
+      "frames": 310,
+      "fps": 60,
+      "file": "wave.qpa",
+      "source": "assets/pet-characters/chatgpt/wave/motion.webm",
+      "sha256": "ad1eb2288d694fac1589ec7aaba54bfbd60bbcf371ee2295979e1a30adb86166"
+    },
+    {
+      "id": "working",
+      "frames": 310,
+      "fps": 60,
+      "file": "working.qpa",
+      "source": "assets/pet-characters/chatgpt/working/motion.webm",
+      "sha256": "e0470bdce6712c0338f76418b623036d47626f21216a64db972a2ad8fe17d6b6"
+    }
+  ],
+  "format": "QPA2"
+}

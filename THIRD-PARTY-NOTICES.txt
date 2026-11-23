@@ -1,0 +1,61 @@
+App-local font attribution
+
+Chakra Petch (Regular / Medium / SemiBold), by Cadson Demak.
+Source: https://github.com/google/fonts/tree/main/ofl/chakrapetch
+SIL Open Font License 1.1. Complete license and attribution are included in fonts/.
+
+Noto Sans SC (Simplified Chinese), by the Noto / Adobe Source Han project authors.
+Source: https://github.com/notofonts/noto-cjk
+SIL Open Font License 1.1. Complete license and attribution are included in fonts/.
+
+The unmodified fonts used for this private build were obtained from the reference
+project's bundled font directory:
+https://github.com/Wunsch2048/codex-bailong-desktop-pet/tree/main/app/fonts
+See fonts/SOURCES.txt for exact included files, original notices and provenance.
+Fonts are loaded only within this application and are never installed into Windows.
+
+UI visual reference
+
+The new WPF dashboard and compact capsule are implemented in this application,
+using the visual arrangement requested by the user from the following article:
+https://www.xiaoheihe.cn/app/bbs/link/92bc72ae870f
+Reference project: https://github.com/Wunsch2048/codex-bailong-desktop-pet
+No Python / Qt runtime from that project is included. No Codex authentication,
+conversation logs, original author's private data or model credentials are bundled.
+
+Character artwork
+
+This version retains the v5.2.0 Little Dragon character artwork and animation
+assets. Source details, asset hashes and permission boundaries remain documented
+in ART-SOURCES.md. Public access does not create a general commercial or
+redistribution license; this deliverable is for the user's private local use.
+
+Historical bubble-frame attribution
+
+Earlier releases adapted the programmatic classic SVG frame geometry from
+DeepSeek-Balance-Whale-Widget v0.4.2 by MeteorNOX. The new reminder design uses a
+rounded rectangular frame. The following historical MIT notice is retained for
+any inherited utility code; no whale images, GIFs or sounds are included.
+Source: https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget
+
+MIT License
+
+Copyright (c) 2026 MeteorNOX
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

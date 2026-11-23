@@ -1,0 +1,146 @@
+{
+  "emotion-angry": {
+    "top": 102,
+    "bottom": 292,
+    "maxTop": 112,
+    "frames": 310
+  },
+  "emotion-cheerful": {
+    "top": 101,
+    "bottom": 292,
+    "maxTop": 116,
+    "frames": 310
+  },
+  "emotion-confused": {
+    "top": 103,
+    "bottom": 291,
+    "maxTop": 106,
+    "frames": 310
+  },
+  "emotion-exasperated": {
+    "top": 102,
+    "bottom": 291,
+    "maxTop": 106,
+    "frames": 310
+  },
+  "emotion-frightened": {
+    "top": 102,
+    "bottom": 292,
+    "maxTop": 108,
+    "frames": 310
+  },
+  "emotion-serious": {
+    "top": 101,
+    "bottom": 291,
+    "maxTop": 108,
+    "frames": 310
+  },
+  "emotion-shy": {
+    "top": 103,
+    "bottom": 292,
+    "maxTop": 106,
+    "frames": 310
+  },
+  "emotion-starry": {
+    "top": 104,
+    "bottom": 291,
+    "maxTop": 110,
+    "frames": 310
+  },
+  "fail": {
+    "top": 103,
+    "bottom": 292,
+    "maxTop": 106,
+    "frames": 310
+  },
+  "idle": {
+    "top": 103,
+    "bottom": 292,
+    "maxTop": 105,
+    "frames": 310
+  },
+  "jump": {
+    "top": 83,
+    "bottom": 293,
+    "maxTop": 118,
+    "frames": 310
+  },
+  "land-recover": {
+    "top": 113,
+    "bottom": 280,
+    "maxTop": 133,
+    "frames": 310
+  },
+  "look": {
+    "top": 78,
+    "bottom": 286,
+    "maxTop": 109,
+    "frames": 310
+  },
+  "move-left": {
+    "top": 101,
+    "bottom": 292,
+    "maxTop": 108,
+    "frames": 310
+  },
+  "move-right": {
+    "top": 97,
+    "bottom": 285,
+    "maxTop": 109,
+    "frames": 310
+  },
+  "reviewing": {
+    "top": 100,
+    "bottom": 291,
+    "maxTop": 105,
+    "frames": 310
+  },
+  "sleep-enter": {
+    "top": 113,
+    "bottom": 280,
+    "maxTop": 150,
+    "frames": 310
+  },
+  "sleep-loop": {
+    "top": 147,
+    "bottom": 278,
+    "maxTop": 150,
+    "frames": 310
+  },
+  "throw-loop": {
+    "top": 106,
+    "bottom": 300,
+    "maxTop": 119,
+    "frames": 310
+  },
+  "throw-start": {
+    "top": 95,
+    "bottom": 282,
+    "maxTop": 125,
+    "frames": 310
+  },
+  "waiting": {
+    "top": 103,
+    "bottom": 291,
+    "maxTop": 107,
+    "frames": 310
+  },
+  "wake": {
+    "top": 106,
+    "bottom": 279,
+    "maxTop": 149,
+    "frames": 310
+  },
+  "wave": {
+    "top": 103,
+    "bottom": 291,
+    "maxTop": 105,
+    "frames": 310
+  },
+  "working": {
+    "top": 104,
+    "bottom": 291,
+    "maxTop": 107,
+    "frames": 310
+  }
+}

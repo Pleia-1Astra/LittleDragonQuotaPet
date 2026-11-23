@@ -1,0 +1,33 @@
+# Build & release outputs
+dist-*/
+release/
+release-*/
+verification-*/
+bin/
+obj/
+
+# Compiled binaries & archives
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# Logs & generated preview images
+*.log
+preview.png
+*-preview.png
+
+# Local research, benchmarks, raw inputs & unbundled asset sources
+_auth-research/
+_perf/
+asset-sources/
+inputs/
+
+# IDE & OS files
+.vs/
+.vscode/
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+.DS_Store

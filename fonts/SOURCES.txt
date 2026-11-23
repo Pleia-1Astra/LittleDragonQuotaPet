@@ -1,0 +1,21 @@
+App-local fonts, not installed into Windows. Unmodified font files.
+
+Chakra Petch, by Cadson Demak (project authors: m4rc1e/Chakra-Petch).
+Project: https://github.com/m4rc1e/Chakra-Petch
+Files: ChakraPetch-Regular.ttf, ChakraPetch-Medium.ttf, ChakraPetch-SemiBold.ttf
+Retrieved from workspace\mockup\references\fonts (same files used by the approved
+third mockup preview). License: SIL Open Font License 1.1, full text in
+ChakraPetch-OFL.txt.
+
+Noto Sans SC, by Google / Adobe (Noto CJK project).
+Project: https://github.com/notofonts/noto-cjk
+Files: NotoSansSC-Medium.otf (medium weight covers Regular roles; see below).
+License: SIL Open Font License 1.1, full text in NotoSansSC-OFL.txt.
+Source notice: NotoSansSC-NOTICE.txt. More weights may be added on demand
+without changing this file's licensing terms.
+
+Digital/latin text uses Chakra Petch; Chinese text uses Noto Sans SC with
+Windows system fallback (Microsoft YaHei UI, Segoe UI) for unsupported glyphs.
+No font installation, no runtime downloads, no subsetting or modification.
+
+
